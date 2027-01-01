@@ -1,4 +1,4 @@
 # harshdemo
 this is my demo
 <br>
-author-harshitha
+author-harshitha demo project
